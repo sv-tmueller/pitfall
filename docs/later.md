@@ -1,0 +1,2 @@
+- [#190](https://github.com/sv-tmueller/pitfall/issues/190) Prevent sideways platform carry through walls including the level 30 bridge
+- [#186](https://github.com/sv-tmueller/pitfall/issues/186) Review ten level mechanic ideas and audit pacing
