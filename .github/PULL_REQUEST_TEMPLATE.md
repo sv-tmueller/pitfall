@@ -12,7 +12,7 @@
 - [ ] `npm run lint` is clean
 - [ ] `npm run typecheck` is clean
 - [ ] Title follows Conventional Commits
-- [ ] Linked issue via `Closes #N`
+- [ ] Linked issue via the closing line below
 - [ ] No em dashes, no AI-cliche phrasing
 
 Closes #
